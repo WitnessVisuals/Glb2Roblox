@@ -1,0 +1,6 @@
+description = "Convert GLB/glTF animations into editable Roblox Studio CurveAnimations."
+prompt = """
+Call the `activate_skill` tool for `glb-animation-to-roblox`, then follow the loaded skill's instructions.
+
+{{args}}
+"""
