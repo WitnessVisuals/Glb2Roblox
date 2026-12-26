@@ -29,6 +29,10 @@
 
 Built for Roblox devs who use coding agents and want keys they can edit. Ask your agent to bring a GLB animation into Roblox Studio: it inspects the rig and clips, exports Luau, and publishes a native `CurveAnimation` with real `RotationCurve` and `Vector3Curve` tracks.
 
+<p align="center">
+  <img src="assets/scene.webp" alt="GLB clip opened, cut into editable keyframes, and staged into Roblox Studio" width="100%">
+</p>
+
 **Needs:** Python 3 on `PATH` (standard library only), a `.glb` or `.gltf` with a skeleton and clips, and Roblox Studio. Publishing uses your Studio login or group permissions.
 
 | Command | What it does |
@@ -118,7 +122,3 @@ mkdir -p ~/.gemini/commands && cp Glb2Roblox/integrations/gemini/commands/glb-an
 Glb2Roblox © 2026 Witness Visuals. Licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0).
 
 Free to reuse with credit: give appropriate credit to **Witness Visuals / Glb2Roblox**, link the license, and indicate if changes were made.
-
-<p align="center">
-  <img src="assets/scene.webp" alt="GLB clips to editable Roblox Studio keyframes" width="100%">
-</p>
