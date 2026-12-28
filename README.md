@@ -21,10 +21,6 @@
   Roblox Studio as native, editable <code>CurveAnimation</code> keyframes.
 </p>
 
-<p align="center">
-  <img src="assets/flow.webp" alt="Inspect, export, Studio" width="100%">
-</p>
-
 ## Use it
 
 Built for Roblox devs who use coding agents and want keys they can edit. Ask your agent to bring a GLB animation into Roblox Studio: it inspects the rig and clips, exports Luau, and publishes a native `CurveAnimation` with real `RotationCurve` and `Vector3Curve` tracks.
